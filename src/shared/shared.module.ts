@@ -20,6 +20,5 @@ import { UserService } from './user.service';
       useClass: LoggingInterceptor,
     },
   ],
-  exports: [UserService],
 })
 export class SharedModule {}
