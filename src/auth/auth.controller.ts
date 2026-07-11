@@ -16,7 +16,6 @@ export class AuthController {
   async login(@Body() userDTO: LoginDTO) {
     const user = await this.userService.findByLogin(userDTO);
     const payload: Payload = {
-      username: user.username,
       seller: user.seller,
     };
     const token = await this.authService.signPayload(payload);
