@@ -3,6 +3,7 @@ export interface CreateProductDTO {
   image: string;
   description: string;
   price: number;
+  notes?: string;
 }
 
 export type UpdateProductDTO = Partial<CreateProductDTO>;
