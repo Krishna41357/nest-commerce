@@ -2,12 +2,11 @@ import { Address } from '../types/user';
 
 export interface LoginDTO {
   username: string;
-  password: string;
+  password: string;3
 }
 
 export interface RegisterDTO {
   username: string;
   password: string;
-  seller?: boolean;
   address?: Address;
 }
